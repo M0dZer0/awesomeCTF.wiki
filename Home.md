@@ -8,9 +8,9 @@
 
 ### 模块导航
 
-[WEB](https://github.com/SJTUzeroking/awesomeCTF/wiki/WEB)
+#### [WEB](https://github.com/SJTUzeroking/awesomeCTF/wiki/WEB)
 
-[MISC](https://github.com/SJTUzeroking/awesomeCTF/wiki/MISC)
+#### [MISC](https://github.com/SJTUzeroking/awesomeCTF/wiki/MISC)
 
 ### 最近更新
 
