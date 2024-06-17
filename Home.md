@@ -6,10 +6,12 @@
 * 了解与CTF相关的网络、调试、取证工具等的使用方法
 * 查看完善的题型解题思路，不用花功夫到处寻找开源资料
 
-## 模块导航
+### 模块导航
 
 [WEB](https://github.com/SJTUzeroking/awesomeCTF/wiki/WEB)
 
-## 最近更新
+[MISC](https://github.com/SJTUzeroking/awesomeCTF/wiki/MISC)
+
+### 最近更新
 
 
