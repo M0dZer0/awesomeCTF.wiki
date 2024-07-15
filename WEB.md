@@ -35,6 +35,18 @@ echo urlencode(~';');
 
 ### 工具篇
 
+#### curl 请求Web服务器的命令行工具
+
+curl是一个发起HTTP请求的工具，常用的命令有：
+
+- -i：显示返回的HTTP请求
+- -X：指定HTTP请求模式（GET/POST等）
+- -d：POST数据
+- -F：文件上传
+- -H：指定HTTP头
+- --cookie：指定HTTP请求的cookie
+- -I：只显示HTTP头，不显示文件内容
+
 ### 教程篇
 
 #### 如何反弹shell
